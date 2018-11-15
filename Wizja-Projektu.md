@@ -22,6 +22,25 @@ Aplikacja jest skierowana do małych firm. Wyróżniamy 3 typy użytkowników:
 * kierownik - nadzorujący pracowników oraz zarządzający ich czasem na porządku dziennym
 * pracownik - używający aplikacji jako medium do czytelnego komunikowania godzin pracy przełożonym
 
+**5. Opis produktu**
+
+Dokładny opis produktu został umieszczony w dokumencie ‘Wymagania funkcjonalne’.
+
+**6. Zakres i ograniczenia**
+
+Pierwsza wersja systemu będzie umożliwiała:
+* Logowanie użytkownika do systemu
+* Odczytywanie wiadomości
+* Dodawanie nowych wiadomości
+* Możliwość zmiany danych użytkownika
+* Możliwość zmiany hasła użytkownika
+* Dodawanie grafików przez pracowników oraz kierowników
+* Zatwierdzanie i zmiana grafiku przez właściciela
+* Dodawanie nowych pracowników przez właściciela
+* Usuwanie pracowników z bazy danych przez właściciela
+* Nadawanie i zmiana uprawnień pracownikom przez właściciela
+
+
 
 
 
