@@ -6,9 +6,13 @@
 **1. Wprowadzenie**
 
 Dokument dotyczy projektu realizowanego w ramach zajęć z Zarządzania Projektem Informatycznym. Niniejszy dokument służy przedstawieniu przeznaczenia tworzonego systemu, jego głównych cech i przyjętych założeń.
+
 **2. Cel**
 
 Celem projektu jest stworzenie nowej aplikacji wspierającej organizację pracy w firmie.  Ma ona umożliwiać zarządzanie godzinami pracy w przedsiębiorstwie oraz w kolejnych w wersjach pełnić dodatkowo rolę  prostego systemu magazynowego.
+
+
+
 
 
 
