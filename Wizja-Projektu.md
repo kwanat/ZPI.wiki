@@ -15,6 +15,13 @@ Celem projektu jest stworzenie nowej aplikacji wspierającej organizację pracy 
 
 Aktualnie istnieją podobne rozwiązania zapewniające wspomaganie zarządzania  czasem. Są one jednak zaimplementowane  jako aplikacje webowe, płatne. Ww. aplikacja umożliwii uniezależnienie od zewnętrznych dostawców oraz możliwość dalszego rozwijania zgodnie z pojawiającymi się wymaganiami.
 
+**4. Użytkownicy**
+
+Aplikacja jest skierowana do małych firm. Wyróżniamy 3 typy użytkowników:
+* właściciel/administrator - mający pełne uprawnienia i decydujący głos w sprawach zatrudnień, urlopów etc
+* kierownik - nadzorujący pracowników oraz zarządzający ich czasem na porządku dziennym
+* pracownik - używający aplikacji jako medium do czytelnego komunikowania godzin pracy przełożonym
+
 
 
 
