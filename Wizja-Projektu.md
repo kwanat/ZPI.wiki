@@ -24,7 +24,7 @@ Aplikacja jest skierowana do małych firm. Wyróżniamy 3 typy użytkowników:
 
 **5. Opis produktu**
 
-Dokładny opis produktu został umieszczony w dokumencie ‘Wymagania funkcjonalne’.
+Dokładny opis produktu został umieszczony w dokumencie ‘[Wymagania funkcjonalne](https://github.com/kwanat/ZPI/wiki/Wymagania-funkcjonalne)’.
 
 **6. Zakres i ograniczenia**
 
