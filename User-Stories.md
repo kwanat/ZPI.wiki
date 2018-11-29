@@ -57,10 +57,9 @@ jako właściciel/kierownik chce aby grafiki same się potwierdzały, aby nie mu
 * Utrzymywanie sesji użytkownika przez 14 dni: 
 jako użytkownik chce mieć pamiętane dane logowania, aby nie musieć robić tego za każdym razem
 * Łatwa rozbudowa aplikacji: 
-jako właściciel chce mieć modularną aplikacje, aby móc ją dodać nowe funkcjonalności w przyszłości
+jako właściciel chce mieć modularną aplikacje, aby móc jej dodać nowe funkcjonalności w przyszłości
 * Bezpieczeństwo danych: 
 jako właściciel chce aby aplikacja była bezpieczna, aby nikt niepowołany nie mógł używać ważnych funkcji
 * Odporność aplikacji na sytuacje awaryjne: 
 jako właściciel chce mieć stabilną platformę, aby mieć pewność, że zawsze mam do niej dostęp
-* Wykorzystanie systemu kontroli wersji w celu przechowywania kolejnych wersji aplikacji: 
 * Przyjazny i intuicyjny interfejs graficzny użytkownika: jako użytkownik chce mieć prosty i czytelny wygląd aplikacji, aby móc używać ją używać bez długich instrukcji
