@@ -9,7 +9,9 @@ Dokument dotyczy projektu realizowanego w ramach zajęć z Zarządzania Projekte
 
 **2. Cel**
 
-Celem projektu jest stworzenie nowej aplikacji wspierającej organizację pracy w firmie.  Ma ona umożliwiać zarządzanie godzinami pracy w przedsiębiorstwie oraz w kolejnych w wersjach pełnić dodatkowo rolę  prostego systemu magazynowego.
+Celem projektu jest stworzenie nowej aplikacji wspierającej organizację pracy w firmie.  Ma ona umożliwiać zarządzanie godzinami pracy w przedsiębiorstwie oraz w kolejnych w wersjach pełnić dodatkowo rolę  prostego systemu magazynowego. Aplikacja pozwoli na zaoszczędzenie czasu zarówno przez właściciela przedsiębiorstwa, jak i przez zatrudnionych w nim pracowników. Aplikacja usprawni procesy istniejące w firmie poprzez ich uporządkowanie oraz zautomatyzowanie. Estymowany czas uzyskany po wprowadzeniu aplikacji w firmie wynosi:
+- 0,2FTE/rok dla pracodawcy
+- 0,04FTE/rok dla każdego pracownika 
 
 **3. Rynek**
 
