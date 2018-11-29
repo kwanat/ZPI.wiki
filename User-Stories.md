@@ -34,19 +34,33 @@
   Jako właściciel chcę zmienić grafik pracowników,
   aby zapewnić odpowiednią liczbę pracowników w przedsiębiorstwie.
  
-* Wyświetlanie produktów z magazynu
-* Zmiana ilości dostępnych produktów przez każdego pracownika
-* Dodawanie nowych produktów przez kierowników i właściciela
-* Wyświetlanie produktów o niskim stanie magazynowym przez kierownictwo i właściciela
-* Dodawanie nowych pracowników przez właściciela
-* Usuwanie pracowników z bazy danych przez właściciela
-* Nadawanie i zmiana uprawnień pracownikom przez właściciela
-* Automatyczne usuwanie z bazy danych wiadomości starszych niż 30 dni
-* Automatyczne usuwanie wniosków urlopowych które uległy przedawnieniu
-* Automatyczne zatwierdzanie grafików, na 7 dni przed rozpoczęciem pracy
-* Utrzymywanie sesji użytkownika przez 14 dni.
-* Łatwa rozbudowa aplikacji
-* Bezpieczeństwo danych
-* Odporność aplikacji na sytuacje awaryjne
-* Wykorzystanie systemu kontroli wersji w celu przechowywania kolejnych wersji aplikacji
-* Przyjazny i intuicyjny interfejs graficzny użytkownika
+* Wyświetlanie produktów z magazynu: 
+Jako właściciel/kierownik/pracownik chce wyświetlić ilość produktów w magazynie
+* Zmiana ilości dostępnych produktów przez każdego pracownika: 
+Jako pracownik chcę zmienić ilość dostępnych produktów
+* Dodawanie nowych produktów przez kierowników i właściciela: 
+Jako kierownik/właściciel chce dodać nowy produkt
+* Wyświetlanie produktów o niskim stanie magazynowym przez kierownictwo i właściciela: 
+Jako kierownik/właściciel chce wyświetlić produkty o niskim stanie
+* Dodawanie nowych pracowników przez właściciela: 
+Jako właściciel chce dodać nowego pracownika
+* Usuwanie pracowników z bazy danych przez właściciela: 
+Jako właściciel chce usunąć pracownika
+* Nadawanie i zmiana uprawnień pracownikom przez właściciela: 
+Jako właściciel chce zmienić uprawnienia pracownika
+* Automatyczne usuwanie z bazy danych wiadomości starszych niż 30 dni: 
+Jako właściciel chce by automatycznie usuwano wiadomości strasze niż 30 dni
+* Automatyczne usuwanie wniosków urlopowych które uległy przedawnieniu: 
+jako właściciel/kierownik chce aby przedawnione wnioski same się usuwały, aby nie tracić czasu na robienie tego ręcznie
+* Automatyczne zatwierdzanie grafików, na 7 dni przed rozpoczęciem pracy: 
+jako właściciel/kierownik chce aby grafiki same się potwierdzały, aby nie musieć potwierdzać każdego etatu osobno
+* Utrzymywanie sesji użytkownika przez 14 dni: 
+jako użytkownik chce mieć pamiętane dane logowania, aby nie musieć robić tego za każdym razem
+* Łatwa rozbudowa aplikacji: 
+jako właściciel chce mieć modularną aplikacje, aby móc ją dodać nowe funkcjonalności w przyszłości
+* Bezpieczeństwo danych: 
+jako właściciel chce aby aplikacja była bezpieczna, aby nikt niepowołany nie mógł używać ważnych funkcji
+* Odporność aplikacji na sytuacje awaryjne: 
+jako właściciel chce mieć stabilną platformę, aby mieć pewność, że zawsze mam do niej dostęp
+* Wykorzystanie systemu kontroli wersji w celu przechowywania kolejnych wersji aplikacji: 
+* Przyjazny i intuicyjny interfejs graficzny użytkownika: jako użytkownik chce mieć prosty i czytelny wygląd aplikacji, aby móc używać ją używać bez długich instrukcji
