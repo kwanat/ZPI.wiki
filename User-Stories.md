@@ -35,21 +35,21 @@
   aby zapewnić odpowiednią liczbę pracowników w przedsiębiorstwie.
  
 * Wyświetlanie produktów z magazynu: 
-Jako właściciel/kierownik/pracownik chce wyświetlić ilość produktów w magazynie
+Jako właściciel/kierownik/pracownik chce wyświetlić ilość produktów w magazynie, aby lepiej zarządzać stanem magazynu
 * Zmiana ilości dostępnych produktów przez każdego pracownika: 
-Jako pracownik chcę zmienić ilość dostępnych produktów
+Jako pracownik chcę zmienić ilość dostępnych produktów, aby nowa ilość zgadzała się z rzeczywistym stanem
 * Dodawanie nowych produktów przez kierowników i właściciela: 
-Jako kierownik/właściciel chce dodać nowy produkt
+Jako kierownik/właściciel chce dodać nowy produkt, aby znalazł się w systemie
 * Wyświetlanie produktów o niskim stanie magazynowym przez kierownictwo i właściciela: 
-Jako kierownik/właściciel chce wyświetlić produkty o niskim stanie
+Jako kierownik/właściciel chce wyświetlić produkty o niskim stanie, aby zapobiegać sytuacji w, której nie ma produktu
 * Dodawanie nowych pracowników przez właściciela: 
-Jako właściciel chce dodać nowego pracownika
+Jako właściciel chce dodać nowego pracownika, aby ów pracownik miał dostęp do systemu
 * Usuwanie pracowników z bazy danych przez właściciela: 
-Jako właściciel chce usunąć pracownika
+Jako właściciel chce usunąć pracownika, aby dany pracownik nie miał już dostępu do systemu
 * Nadawanie i zmiana uprawnień pracownikom przez właściciela: 
-Jako właściciel chce zmienić uprawnienia pracownika
+Jako właściciel chce zmienić uprawnienia pracownika, aby pracownik nie mógł wykorzystywać danej funkcjonalności systemu
 * Automatyczne usuwanie z bazy danych wiadomości starszych niż 30 dni: 
-Jako właściciel chce by automatycznie usuwano wiadomości strasze niż 30 dni
+Jako właściciel chce by automatycznie usuwano wiadomości starsze niż 30 dni, aby ograniczyć zużycie powierzchni dyskowej
 * Automatyczne usuwanie wniosków urlopowych które uległy przedawnieniu: 
 jako właściciel/kierownik chce aby przedawnione wnioski same się usuwały, aby nie tracić czasu na robienie tego ręcznie
 * Automatyczne zatwierdzanie grafików, na 7 dni przed rozpoczęciem pracy: 
